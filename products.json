@@ -1,0 +1,62 @@
+[
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Butter Masala",
+    "description": "Rich creamy curry",
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Mutton Biryani",
+    "description": "Spicy rice dish",
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Spring Rolls",
+    "description": "Crispy starter",
+    "Stock": false
+  },
+  {
+    "productId": 7,
+    "productName": "Fried Rice",
+    "description": "Quick meal option",
+    "Stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Fish Curry",
+    "description": "Traditional coastal dish",
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Pasta",
+    "description": "Italian favorite",
+    "Stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "Dosa",
+    "description": "South Indian breakfast",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Ice Cream",
+    "description": "Sweet dessert",
+    "Stock": true
+  }
+]
